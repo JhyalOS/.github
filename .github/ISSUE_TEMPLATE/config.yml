@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: A security problem
+    url: https://github.com/JhyalOS/JhyalOS/security/advisories/new
+    about: Anything that could be used against other people's NAS. This stays private until it is fixed.
+  - name: The guide
+    url: https://jhyalos.github.io/help/
+    about: How to install, set up and look after JhyalOS.

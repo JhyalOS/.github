@@ -1,0 +1,41 @@
+name: Hardware report
+description: How JhyalOS ran on your machine. This is how boards get onto the tested list.
+labels: [hardware]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Both commands come with the download. `speed.sh here` runs on the NAS right after it is turned on; `speed.sh from` runs on another computer on the same network, over a cable if you can.
+  - type: input
+    id: board
+    attributes:
+      label: Machine
+      placeholder: "Orange Pi 5 Plus, 16 GB, Armbian 25 (Debian 13)"
+    validations:
+      required: true
+  - type: dropdown
+    id: how
+    attributes:
+      label: Installed with
+      options: [The install script, The disk image, The Raspberry Pi image]
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: Output of `sudo ./install.sh --check`
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: speed
+    attributes:
+      label: Output of `sudo ./speed.sh here` and `./speed.sh from ...`
+      render: text
+  - type: textarea
+    id: notes
+    attributes:
+      label: What worked, and what did not
+      description: Drives, network, apps, video, sleep, anything you tried.
+    validations:
+      required: true

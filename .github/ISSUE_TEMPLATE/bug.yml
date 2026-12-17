@@ -1,0 +1,31 @@
+name: Something does not work
+description: JhyalOS did something wrong, or did not do what it said.
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: In Settings, under This NAS.
+      placeholder: "0.5.0"
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: The NAS
+      placeholder: "Raspberry Pi 5, 8 GB, two NVMe drives"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: support
+    attributes:
+      label: Support file or log
+      description: Settings → This NAS → Make a support file. Names, addresses and passwords are taken out, but read it before you attach it.

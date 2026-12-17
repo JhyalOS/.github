@@ -1,0 +1,18 @@
+name: A translation reads wrong
+description: Text in your language that is wrong, odd, or not what people say.
+labels: [translation]
+body:
+  - type: dropdown
+    id: lang
+    attributes:
+      label: Language
+      options: [नेपाली (Nepali), हिन्दी (Hindi), 简体中文 (Chinese), Español, Français, Deutsch, Português (Brasil), 日本語 (Japanese), Русский (Russian), Another language]
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where, what it says, and what it should say
+      description: A screenshot helps.
+    validations:
+      required: true
