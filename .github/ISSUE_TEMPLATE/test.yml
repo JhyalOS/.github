@@ -1,0 +1,49 @@
+name: Test report
+description: How a release did on your machine, step by step, from the test script.
+labels: [test-report]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. The steps are in [Testing a release](https://github.com/JhyalOS/JhyalOS/blob/main/TESTING.md). A failed step is the most useful thing you can send.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown in Control Panel → Updates.
+      placeholder: "0.5.0"
+    validations:
+      required: true
+  - type: input
+    id: machine
+    attributes:
+      label: Machine and drives
+      placeholder: "Intel N100 mini PC, 16 GB, three 4 TB drives in a USB enclosure"
+    validations:
+      required: true
+  - type: checkboxes
+    id: passed
+    attributes:
+      label: Steps that passed
+      description: Leave a step unticked if it failed or you skipped it, and say which below.
+      options:
+        - label: 1. Install
+        - label: 2. Set it up
+        - label: 3. Copy files in
+        - label: 4. Get a file back
+        - label: 5. Pull a drive
+        - label: 6. Put a drive back
+        - label: 7. Install an app
+        - label: 8. Restart
+        - label: 9. Update
+  - type: textarea
+    id: failed
+    attributes:
+      label: What went wrong, or felt confusing
+      description: What you did, what you expected, what happened instead. Words on the screen you did not understand count too.
+  - type: textarea
+    id: support
+    attributes:
+      label: Support file
+      description: If something went wrong, paste the support file from Control Panel → System. Read it first; names, addresses and passwords are already replaced.
+      render: text
