@@ -27,12 +27,13 @@ You run it from a desktop in your browser, in plain words.
 |---|---|
 | [**JhyalOS**](https://github.com/JhyalOS/JhyalOS) | Downloads, release notes and issues. Start here. |
 | [**Website and guide**](https://jhyalos.github.io/JhyalOS/) | What it does, how to install it, and how to use every part |
+| [**Community apps**](https://github.com/JhyalOS/community-apps) | Apps that people send in. Add one with a pull request |
 | [**Security**](https://github.com/JhyalOS/JhyalOS/security/advisories/new) | Report privately anything that could be used against other people's NAS |
 
 ## Where it stands
 
 JhyalOS is young. It works in virtual machines and is getting ready for its first test release; there is nothing to download yet. If you have a Raspberry Pi 4 or 5, an RK3588 board or a small PC, a [hardware report](https://github.com/JhyalOS/JhyalOS/issues/new?template=hardware.yml) will help more than anything else once it is out.
 
-The source code will be published under the GNU General Public License, version 3, with version 1.0.
+JhyalOS is made by Anup Khanal. The source code will be published under the GNU General Public License, version 3, with version 1.0.
 
 <div align="center"><sub><i>Jhyal (झ्याल) is Nepali for window.</i></sub></div>

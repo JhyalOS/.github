@@ -24,6 +24,13 @@ JhyalOS speaks ten languages, all translated by machine and none yet read by
 someone who speaks them. If one is yours, open it, use it for a while, and
 [say what reads wrong](https://github.com/JhyalOS/JhyalOS/issues/new?template=translation.yml).
 
+## Add an app
+
+Apps that are not in the store can go in the
+[community catalogue](https://github.com/JhyalOS/community-apps): open a pull
+request there with a folder for the app. Its page says what goes in the folder
+and what an app needs to be merged.
+
 ## Report a problem
 
 [Open an issue](https://github.com/JhyalOS/JhyalOS/issues/new/choose) with what you did, what you
